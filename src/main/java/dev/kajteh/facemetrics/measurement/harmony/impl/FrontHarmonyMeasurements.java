@@ -13,14 +13,15 @@ public final class FrontHarmonyMeasurements {
     private FrontHarmonyMeasurements() {}
 
     public static final HarmonyMeasurement TOTAL_FWHR = new HarmonyMeasurement() {
+
         @Override
         public @NotNull MeasurementRange getIdealRange(@NotNull Gender gender) {
-            return null;
+            return MeasurementRange.of(0, 1); // todo
         }
 
         @Override
         public @NotNull MeasurementRange getToleranceRange(@NotNull Gender gender) {
-            return null;
+            return MeasurementRange.of(0, 1); // todo
         }
 
         @Override
