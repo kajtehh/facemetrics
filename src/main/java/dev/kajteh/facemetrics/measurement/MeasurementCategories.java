@@ -4,7 +4,7 @@ import dev.kajteh.facemetrics.measurement.harmony.HarmonyMeasurement;
 
 import java.util.Set;
 
-import static dev.kajteh.facemetrics.measurement.harmony.impl.FrontHarmonyMeasurements.TOTAL_FWHR;
+import static dev.kajteh.facemetrics.measurement.harmony.FrontHarmonyMeasurements.TOTAL_FWHR;
 
 public final class MeasurementCategories {
 

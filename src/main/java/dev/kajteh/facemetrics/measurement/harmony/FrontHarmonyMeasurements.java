@@ -1,11 +1,10 @@
-package dev.kajteh.facemetrics.measurement.harmony.impl;
+package dev.kajteh.facemetrics.measurement.harmony;
 
 import dev.kajteh.facemetrics.Gender;
 import dev.kajteh.facemetrics.landmark.Landmark;
 import dev.kajteh.facemetrics.landmark.LandmarkContext;
 import dev.kajteh.facemetrics.measurement.MeasurementRange;
 import dev.kajteh.facemetrics.measurement.MeasurementReading;
-import dev.kajteh.facemetrics.measurement.harmony.HarmonyMeasurement;
 import org.jetbrains.annotations.NotNull;
 
 public final class FrontHarmonyMeasurements {

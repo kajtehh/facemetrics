@@ -20,7 +20,7 @@ public final class ScanTest {
             .create();
 
     public static void main(String[] args) {
-        final LandmarkContext landmarks = new LandmarkContext(Map.of(
+        final var landmarkContext = new LandmarkContext(Map.of(
                 Landmark.HAIRLINE, new Point(5, 3),
 
                 Landmark.CHEEKBONE_LEFT, new Point(0, 8),
@@ -31,7 +31,7 @@ public final class ScanTest {
 
         final ScanResult result = MeasurementScanner.scan(
                 MeasurementCategories.FRONT_HARMONY,
-                landmarks,
+                landmarkContext,
                 Gender.MALE
         );
 
